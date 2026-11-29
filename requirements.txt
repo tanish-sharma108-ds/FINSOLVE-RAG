@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+streamlit
+python-dotenv
+requests
+pandas
+numpy
+tqdm
+chromadb
+sentence-transformers
+langchain
+langchain-groq
+groq
+python-multipart

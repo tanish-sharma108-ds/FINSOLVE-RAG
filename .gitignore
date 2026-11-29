@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.venv/
+.env
+*.env
+
+# IDE directories
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Chroma DB persistence
+chroma_db/
+index/
+*.sqlite3
+*.db
+
+# HuggingFace cache
+~/.cache/huggingface/
+hf_cache/
+huggingface/
+
+# Logs
+logs/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build outputs
+dist/
+build/
+
+# Pytest cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Backup files
+*.bak
+*.tmp
+*.swp
